@@ -1,0 +1,152 @@
+
+
+# Manual de usuario | Atlas Cartográfico Web V2 Open
+
+**Plantilla cartográfica modular y personalizable**  
+**Autor:** Javier Aparicio García  
+**Destinatarios:** personas que consultan información geográfica en el visor.
+
+## 1. Presentación
+
+El **Atlas Cartográfico Web V2 Open** permite explorar información geográfica sobre un mapa, activar capas KML organizadas por categorías, consultar atributos de sus elementos, ver contenidos informativos en ventanas modales y exportar el mapa a PDF en alta resolución.
+
+Esta versión usa mapas base gratuitos de Esri y OpenLayers, y no requiere clave de Google Maps.
+
+**Importante:** no incluye panel administrativo para subir archivos o crear categorías. Esas tareas requieren editar `js/config/kml-layers.js` y el HTML.
+
+## 2. Requisitos
+
+- Navegador moderno con JavaScript.
+- Conexión a internet para cargar mapas base de Esri, OpenLayers y los KML.
+- Los archivos KML deben estar accesibles en las rutas definidas en el proyecto.
+
+## 3. Elementos principales de la pantalla
+
+| Elemento | Para qué sirve |
+|---|---|
+| Encabezado | Identifica el visor y ofrece espacios para logotipos personalizables. |
+| Mapa | Muestra el mapa base y las geometrías de las capas activadas. |
+| Selector **Mapa base ▾** | Flota en la esquina superior izquierda del mapa; abre un panel con Mapa, Satélite y Etiquetas. |
+| Panel lateral de capas | Organiza las categorías y subcategorías consultables. |
+| Casillas de verificación | Solicitan mostrar u ocultar una capa KML. |
+| **Pantalla Completa** | Amplía el visor, oculta contenidos complementarios y habilita **Exportar PDF**. |
+| **Exportar PDF** | Visible solo en pantalla completa; genera y descarga un PDF con el mapa actual. |
+| **Limpiar Mapa** | Retira capas, reinicia casillas y devuelve la vista al estado inicial. |
+| Ventanas emergentes del mapa | Presentan atributos de una entidad geográfica seleccionada. |
+| Tarjetas temáticas | Dan acceso a contenido descriptivo mediante ventanas Fancybox. |
+| Carrusel | Presenta imágenes o enlaces de referencia configurados por la instalación. |
+| Pie de página | Muestra datos y recursos de identificación personalizables. |
+
+## 4. Navegar por categorías y acordeones
+
+El panel agrupa las capas en encabezados desplegables.
+
+1. Seleccione el nombre de una categoría principal para abrirla.
+2. Si contiene subcategorías, seleccione el encabezado correspondiente.
+3. Localice las casillas de las capas disponibles.
+4. Vuelva a seleccionar el encabezado para cerrar el grupo.
+
+El JavaScript y los estilos contemplan hasta **tres niveles** de acordeones, aunque el HTML de demostración muestra ejemplos de dos niveles.
+
+## 5. Mostrar y ocultar capas KML
+
+1. Abra la categoría correspondiente.
+2. Marque la casilla de la capa que desea consultar.
+3. Espere a que se descargue y procese el KML.
+4. Observe la geometría representada en el mapa.
+5. Desmarque la casilla para ocultar la capa.
+
+Tipos de geometría habituales:
+- **Puntos:** ubicaciones representadas mediante símbolos o iconos.
+- **Líneas:** trazos como rutas, límites lineales o redes.
+- **Polígonos:** superficies delimitadas.
+
+Los colores, grosores e iconos dependen de la información KML y de la configuración del visor.
+
+## 6. Explorar el mapa y cambiar de mapa base
+
+- **Acercar o alejar:** utilice los controles o gestos habituales del dispositivo.
+- **Desplazarse:** arrastre el mapa hacia otra zona.
+- **Cambiar mapa base:** pulse el botón **Mapa base ▾** en la esquina superior izquierda y elija **Mapa** o **Satélite**.
+- **Etiquetas (nombres de calles y lugares):** al elegir **Satélite**, se habilita la casilla **Etiquetas** dentro del panel. Márquela si desea superponer nombres de calles y lugares sobre la imagen satelital. En modo **Mapa (Topo)** la casilla queda deshabilitada porque el mapa base ya incluye etiquetas.
+
+## 7. Consultar atributos geográficos
+
+Al seleccionar una entidad representada en el mapa se abre una ventana emergente (globo) con información asociada:
+
+- Si el KML contiene una tabla en `description`, se muestra tal cual.
+- Si no, se listan las propiedades del elemento, omitiendo campos técnicos y usando alias legibles («Nombre», «Tipo», «Código»).
+
+La ventana se ancla a la geometría seleccionada (icono, cuadrado, línea) y se ajusta para no salir del área visible. Se cierra con el botón **×** de su esquina superior derecha o al hacer clic en una zona vacía del mapa.
+
+## 8. Tarjetas temáticas y ventanas informativas
+
+Debajo del visor existen categorías temáticas de ejemplo con enlaces informativos. Al seleccionar un enlace se abre una ventana modal de Fancybox con contenido descriptivo. Utilice el botón **Cerrar** para volver a la página.
+
+## 9. Pantalla completa
+
+La opción **Pantalla Completa** permite ampliar el área de trabajo cartográfica.
+
+### Para activarla
+1. Seleccione **Pantalla Completa**.
+2. El contenedor se expande y el carrusel, las tarjetas y el pie de página se ocultan temporalmente.
+3. Aparece el botón **Exportar PDF** sobre el mapa.
+
+### Para salir
+- Seleccione **Salir Pantalla Completa** o utilice el mecanismo habitual del navegador (`Esc`).
+
+Al salir, la aplicación restaura la disposición normal y oculta el botón de exportar.
+
+## 10. Exportar a PDF
+
+La exportación a PDF está disponible **solo en pantalla completa**, para garantizar que la captura del mapa tenga alta resolución.
+
+### Procedimiento
+1. Active las capas que desea incluir.
+2. Ajuste el encuadre y el zoom del mapa.
+3. Entre en **Pantalla Completa**.
+4. Pulse **Exportar PDF**.
+5. Espere unos instantes: se descargará un archivo `visor-cartografico.pdf`.
+
+El PDF resultante es A4 horizontal, con un título superior y la imagen del mapa escalada proporcionalmente para llenar la hoja sin deformarse.
+
+## 11. Limpiar el mapa
+
+Seleccione **Limpiar Mapa** para:
+- Cerrar la ventana de atributos abierta.
+- Retirar las entidades cartográficas cargadas.
+- Desmarcar las casillas del formulario.
+- Ocultar las galerías asociadas a capas.
+- Contraer los acordeones.
+- Restablecer centro, zoom y mapa base Topo.
+- Deshabilitar el check de etiquetas.
+
+**Limpiar no elimina los archivos KML del servidor.** Al volver a seleccionar una capa, el visor necesitará descargarla nuevamente.
+
+## 12. Problemas frecuentes
+
+| Situación | Acción recomendada |
+|---|---|
+| El mapa no aparece | Verifique conexión y recargue; revise la consola. |
+| Una capa no se muestra | Compruebe que su KML exista, sea accesible y corresponda a la ruta configurada. |
+| Una capa tarda en cargar | Espere la descarga inicial y evite pulsar repetidamente la casilla. |
+| Un icono no aparece | Puede faltar el archivo gráfico o no estar disponible su URL. |
+| El selector de mapa base no abre | Recargue la página; verifique que no haya errores en consola. |
+| Etiquetas no aparecen | Verifique estar en Satélite y que la casilla **Etiquetas** esté marcada. |
+| La ventana de atributos tapa el icono | Acerque el mapa o cierre y vuelva a abrir la ventana. |
+| **Exportar PDF** no aparece | Debe estar en pantalla completa para verlo. |
+| El PDF no se descarga | Revise la consola; compruebe que jsPDF se cargó correctamente. |
+| El PDF sale con baja resolución | Asegúrese de exportar desde pantalla completa y con el navegador a tamaño adecuado. |
+
+## 13. Alcance y limitaciones
+
+- Mapas base gratuitos de Esri con atribución.
+- Formato de entrada actual: KML administrado por el proyecto.
+- No hay panel para cargar GeoJSON o Shapefile en esta versión.
+- La plantilla pública incluirá solo datos de demostración.
+- El comportamiento final puede variar según navegador y tamaño de pantalla.
+
+## 14. Créditos y soporte
+
+**Autor:** Javier Aparicio García.  
+Para incidencias de una instalación concreta, contacte al responsable que la administra. Los servicios profesionales de personalización, instalación, integración, capacitación, soporte y mantenimiento se cotizan según alcance.

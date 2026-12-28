@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="Content-Language" content="es">
+    <title>Visor Cartográfico Interactivo — Plantilla V2 Open</title>
+
+    <!-- Librerías externas (mismas que V2) -->
+    <script src="https://unpkg.com/@mapbox/togeojson@0.16.0/togeojson.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/base/jquery-ui.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+
+    <!-- jsPDF para exportar PDF sin window.print -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- ============================================================
+         OPENLAYERS 10 (reemplaza a Google Maps)
+         ============================================================ -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.11.0/ol.css">
+    <script src="https://cdn.jsdelivr.net/npm/ol@10.11.0/dist/ol.js"></script>
+
+    <!-- Hojas de estilo modulares (mismas que V2) -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/accordion.css" />
+    <link rel="stylesheet" href="css/map-ui.css" />
+    <link rel="stylesheet" href="css/modals-frascos.css" />
+    <link rel="stylesheet" href="css/print.css" media="print" />
+
+    <!-- Scripts modulares (mismo orden que V2) -->
+    <script src="js/config/map-config.js"></script>
+    <script src="js/config/kml-layers.js"></script>
+    <script src="js/map/kml-styles.js"></script>
+    <script src="js/map/kml-loader.js"></script>
+    <script src="js/map/map-init.js"></script>
+    <script src="js/ui/accordion.js"></script>
+    <script src="js/ui/fullscreen.js"></script>
+    <script src="js/ui/reset-map.js"></script>
+    <script src="js/ui/print-map.js"></script>
+    <script src="js/ui/modals.js"></script>
+    <script src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div id="contenedor" class="modo-normal">
+
+        <!-- ENCABEZADO -->
+        <div id="header-atlas">
+            <div class="header-logo-left">
+                <img src="./assets/icons/logo-left-placeholder.svg" alt="Logo izquierdo" />
+            </div>
+            <h2 class="titulo-atlas">Visor Cartográfico Interactivo</h2>
+            <div class="header-logo-right">
+                <img src="./assets/icons/logo-right-placeholder.svg" alt="Logo derecho" />
+            </div>
+        </div>
+
+        <div id="div_max_mapa">
+            <a href="#" id="max_mapa" onclick="alternarPantallaCompleta(); return false;">Pantalla Completa</a>
+        </div>
+
+        <!-- MAPA Y PANEL DE CAPAS -->
+        <div class="map-section-wrapper">
+
+            <div style="flex: 1 1 80%; height: 100%; position: relative; padding: 0; margin: 0;">
+
+                <div id="btnImprimirFlotante" class="oculto-normal" onclick="imprimirMapa();"
+                    title="Exportar mapa a PDF">
+                    📄 Exportar PDF
+            </div>
+
+            <div id="map"
+                style="width: 100%; height: 100%; border: 1px solid #b5b5b5; border-radius: 4px; box-sizing: border-box; position: relative;">
+
+                <!-- Botón compacto que abre/cierra el panel de mapa base -->
+                <button type="button" id="btnMapaBaseToggle" class="mapa-base-toggle" title="Elegir mapa base">
+                    🗺️ <span id="btnMapaBaseTexto">Mapa base</span> ▾
+                </button>
+
+                <!-- Panel desplegable (oculto por defecto) -->
+                <div id="mapaBaseSelector" class="mapa-base-selector oculto">
+                    <button type="button" class="mapa-base-btn activa" data-map="roadmap">Mapa</button>
+                    <button type="button" class="mapa-base-btn" data-map="satellite">Satélite</button>
+                    <label class="mapa-base-etiquetas" title="Mostrar nombres de calles (solo en Satélite)">
+                        <input type="checkbox" id="chkEtiquetas" disabled />
+                        Etiquetas
+                    </label>
+                </div>
+
+            </div>
+        </div>
+
+        <form id="formulario"
+            style="flex: 0 0 25%; height: 100%; overflow: hidden; margin: 0; box-sizing: border-box; display: flex; flex-direction: column;">
+            <div id="toggle_box" class="modern-accordion"
+                style="flex: 1; width: 100%; overflow-y: auto; box-sizing: border-box; scrollbar-gutter: stable;">
+
+                <!-- GRUPO 1 -->
+                <div class="accordion-group">
+                    <div class="accordion-header">Capas Base</div>
+                    <div class="accordion-body" style="display: none;">
+                        <ul class="menu-list">
+                            <li><input id="chk_101_g1" data-kml-id="101" onClick="mostrar_kml(this.dataset.kmlId);"
+                                    type="checkbox"><span>Polígono base (ejemplo)</span></li>
+                            <li><input id="chk_102_g1" data-kml-id="102" onClick="mostrar_kml(this.dataset.kmlId);"
+                                    type="checkbox"><span>Red de líneas (ejemplo)</span></li>
+                            <li><input id="chk_103_g1" data-kml-id="103" onClick="mostrar_kml(this.dataset.kmlId);"
+                                    type="checkbox"><span>Puntos de interés (ejemplo)</span></li>
+                        </ul>
+
+                        <div class="sub-accordion-group">
+                            <div class="sub-accordion-header">Subgrupo de Capas</div>
+                            <div class="sub-accordion-body" style="display: none;">
+                                <ul class="menu-list">
+                                    <li><input id="chk_201_g1" data-kml-id="201"
+                                            onClick="event.stopPropagation(); mostrar_kml(this.dataset.kmlId);"
+                                            type="checkbox"><span>Capa secundaria A</span></li>
+                                    <li><input id="chk_202_g1" data-kml-id="202"
+                                            onClick="event.stopPropagation(); mostrar_kml(this.dataset.kmlId);"
+                                            type="checkbox"><span>Capa secundaria B</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GRUPO 2 -->
+                <div class="accordion-group">
+                    <div class="accordion-header">Categoría Temática 2</div>
+                    <div class="accordion-body" style="display: none;">
+                        <div class="sub-accordion-group">
+                            <div class="sub-accordion-header">Subcategoría 2.1</div>
+                            <div class="sub-accordion-body" style="display: none;">
+                                <ul class="menu-list">
+                                    <li><input id="chk_101_g2" data-kml-id="101"
+                                            onClick="mostrar_kml(this.dataset.kmlId);" type="checkbox"><span>Polígono
+                                            base (ejemplo)</span></li>
+                                    <li><input id="chk_103_g2" data-kml-id="103"
+                                            onClick="mostrar_kml(this.dataset.kmlId);" type="checkbox"><span>Puntos
+                                            de interés (ejemplo)</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div
+                style="flex-shrink: 0; padding: 8px; background: #f8f9fa; border-top: 1px solid #b5b5b5; box-sizing: border-box; width: 100%;">
+                <button type="button" onClick="limpiar_mapa();" class="btn-limpiar">Limpiar Mapa</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- CONTENIDO MODAL DE EJEMPLO PARA FANCYBOX -->
+    <div id="texto1" style="width:400px; display:none;">
+        <h1 style="border-bottom: solid; border-bottom-color: #022D57;">Categoría General</h1>
+        <p>Texto descriptivo de ejemplo para mostrar información detallada dentro del modal.</p>
+    </div>
+    <div id="texto2" style="width:400px; display:none;">
+        <h1 style="border-bottom: solid; border-bottom-color: #022D57;">Detalle de Tema</h1>
+        <p>Contenido de ejemplo para fichas informativas o glosario del visor.</p>
+    </div>
+
+    <!-- TARJETAS / ACCESOS INFERIORES GENÉRICOS -->
+    <table class="frascos-container" width="100%" cellspacing="0" cellpadding="0"
+        style="margin-top: 30px !important; border-top: 1px solid #eeeeee; padding-top: 30px;">
+        <tr>
+            <td width="20%" height="180" align="center" style="padding: 10px;" valign="top">
+                <a href="#texto1" class="super-link cat1 fancybox encabezado"
+                    style="color:#022D57 !important;">Categoría 1</a>
+                <a href="#texto2" class="super-link cat1 fancybox" style="margin-top:12px;">Elemento A</a>
+                <a href="#texto2" class="super-link cat1 fancybox" style="margin-top:8px;">Elemento B</a>
+            </td>
+            <td width="20%" height="180" align="center" style="padding: 10px;" valign="top">
+                <a href="#texto1" class="super-link cat2 fancybox encabezado"
+                    style="color:#9C020E !important;">Categoría 2</a>
+                <a href="#texto2" class="super-link cat2 fancybox" style="margin-top:12px;">Elemento A</a>
+                <a href="#texto2" class="super-link cat2 fancybox" style="margin-top:8px;">Elemento B</a>
+            </td>
+            <td width="20%" height="180" align="center" style="padding: 10px;" valign="top">
+                <a href="#texto1" class="super-link cat3 fancybox encabezado"
+                    style="color:#EF9A49 !important;">Categoría 3</a>
+                <a href="#texto2" class="super-link cat3 fancybox" style="margin-top:12px;">Elemento A</a>
+                <a href="#texto2" class="super-link cat3 fancybox" style="margin-top:8px;">Elemento B</a>
+            </td>
+            <td width="20%" height="180" align="center" style="padding: 10px;" valign="top">
+                <a href="#texto1" class="super-link cat4 fancybox encabezado"
+                    style="color:#4C483F !important;">Categoría 4</a>
+                <a href="#texto2" class="super-link cat4 fancybox" style="margin-top:12px;">Elemento A</a>
+                <a href="#texto2" class="super-link cat4 fancybox" style="margin-top:8px;">Elemento B</a>
+            </td>
+            <td width="20%" height="180" align="center" style="padding: 10px;" valign="top">
+                <a href="#texto1" class="super-link cat5 fancybox encabezado"
+                    style="color:#006D2C !important;">Categoría 5</a>
+                <a href="#texto2" class="super-link cat5 fancybox" style="margin-top:12px;">Elemento A</a>
+                <a href="#texto2" class="super-link cat5 fancybox" style="margin-top:8px;">Elemento B</a>
+            </td>
+        </tr>
+    </table>
+
+    </div> <!-- FIN DEL CONTENEDOR PRINCIPAL (#contenedor) -->
+
+    <!-- SLIDER / CARRUSEL GENÉRICO -->
+    <div class="banner-slider-container">
+        <div class="banner-slider-track">
+            <!-- GRUPO 1 -->
+            <div class="banner-slider-item"><a href="https://example.org" target="_blank" rel="noreferrer noopener"><img
+                        src="./assets/icons/slide-placeholder-1.svg" alt="Recurso 1"></a></div>
+            <div class="banner-slider-item"><a href="https://example.org" target="_blank" rel="noreferrer noopener"><img
+                        src="./assets/icons/slide-placeholder-2.svg" alt="Recurso 2"></a></div>
+            <div class="banner-slider-item"><a href="https://example.org" target="_blank" rel="noreferrer noopener"><img
+                        src="./assets/icons/slide-placeholder-3.svg" alt="Recurso 3"></a></div>
+
+            <!-- GRUPO 2 (DUPLICADO PARA BUCLE CONTINUO) -->
+            <div class="banner-slider-item"><a href="https://example.org" target="_blank" rel="noreferrer noopener"><img
+                        src="./assets/icons/slide-placeholder-1.svg" alt="Recurso 1"></a></div>
+            <div class="banner-slider-item"><a href="https://example.org" target="_blank" rel="noreferrer noopener"><img
+                        src="./assets/icons/slide-placeholder-2.svg" alt="Recurso 2"></a></div>
+            <div class="banner-slider-item"><a href="https://example.org" target="_blank" rel="noreferrer noopener"><img
+                        src="./assets/icons/slide-placeholder-3.svg" alt="Recurso 3"></a></div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA GENÉRICO -->
+    <footer class="app-footer">
+        <div class="footer-logo-container">
+            <img src="./assets/icons/footer-left-placeholder.svg" alt="Logo pie izquierdo" />
+        </div>
+
+        <div class="footer-text-content">
+            <h3>Visor Cartográfico Interactivo</h3>
+            <p>Dirección o ubicación de referencia · Código Postal</p>
+            <p>Sitio web: https://example.org</p>
+            <p>Contacto: contacto@example.org</p>
+        </div>
+
+        <div class="footer-logo-container">
+            <img src="./assets/icons/footer-right-placeholder.svg" alt="Logo pie derecho" />
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,7732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Document id="desarenadores2026" xsi:schemaLocation="http://www.opengis.net/kml/2.2 http://schemas.opengis.net/kml/2.2.0/ogckml22.xsd http://www.google.com/kml/ext/2.2 http://code.google.com/apis/kml/schema/kml22gx.xsd">
+	<name>desarenadores2026</name>
+	<Snippet maxLines="0"></Snippet>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1327"></atom:link>
+	<StyleMap id="IconStyle0117">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0137</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0128</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01125">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01312</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01212</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle011">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01319</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01218</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01117">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01329</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01220</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0110">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0133</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0127</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01111">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0139</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01226</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0111">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle013</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0129</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01110">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01315</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0124</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0112">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01318</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0126</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01112">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0138</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle012</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01113">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0136</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01222</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01118">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01327</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01228</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0113">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01324</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0125</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01119">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01320</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01224</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01121">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0134</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01210</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0114">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01326</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0123</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0115">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01322</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01219</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01122">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01323</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01215</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0116">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01314</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01216</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01120">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01328</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01221</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01126">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01316</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01223</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01114">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01313</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01225</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01123">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01321</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01227</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01115">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01317</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01217</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01116">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0131</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01213</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01124">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01311</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0120</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0118">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0130</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01211</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01127">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0135</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0121</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle0119">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle0132</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0122</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01128">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01325</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01214</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="IconStyle01129">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle01310</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle01229</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="IconStyle012">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0120">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0128">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0122">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0123">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0124">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01211">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0129">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01210">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0125">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0126">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0127">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01220">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01215">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01221">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01213">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01214">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01222">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01223">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01216">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01224">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01212">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01225">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0121">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01217">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01226">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01227">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01218">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01228">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01229">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01219">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01310">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01311">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01312">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01313">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01319">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01320">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01321">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle013">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0130">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0131">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01323">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01324">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01314">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01315">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0132">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01316">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0134">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01325">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0135">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01322">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0136">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0133">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0137">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01317">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01326">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01318">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01327">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01328">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0138">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle0139">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Style id="IconStyle01329">
+		<IconStyle>
+			<scale>0.7</scale>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/desarenadores.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Folder id="FeatureLayer0">
+		<name>desarenadores2026</name>
+		<open>1</open>
+		<Snippet maxLines="0"></Snippet>
+		<Placemark id="ID_00001">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/26.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Icacos</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-26</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Icacos</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Icacos Ramal II</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Base Naval</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>4</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Icacos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>12</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°50´31.99"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°50´54.68"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>8</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>0</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere reconstrucción</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>04/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01111</styleUrl>
+			<Point>
+				<coordinates>-99.84852837556619,16.84220277777776,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00002">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/2.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Ahuehuete II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-02</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Ahuehuete II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Alacrán</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Jardín</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>And. Agua Marina y prolongación ahuehuetes</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Jardín Mangos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>113</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°53´30.04"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°57´04.25"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcila</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve manual y mantenimiento en la base de la cortina.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>20/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01112</styleUrl>
+			<Point>
+				<coordinates>-99.95117987765983,16.89167777777776,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00003">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/1.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Ahuehuete I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-01</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Ahuehuete I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Alacrán</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Jardín</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>And. Perla y prolongación ahuehuetes</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Jardín Mangos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>117</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°53´31.09"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°57´03.04"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcilla</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve manual y mantenimiento en la base de la cortina. El retiro de troncos talados en base del desarenador.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>20/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01125</styleUrl>
+			<Point>
+				<coordinates>-99.95084444444444,16.89196944444443,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00004">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/31.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>El Rastro</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-31</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>El Rastro</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>17</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Los Manantiales</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Sabana</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Río Balzas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Los Manantiales</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>55</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´19.52"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°49´19.60"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>4.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>8</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcilla</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve mecánico, encadenamiento 0 + 371.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>24/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01126</styleUrl>
+			<Point>
+				<coordinates>-99.82216530721395,16.87203333333329,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00005">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/30.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Cumbres las brisas III</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-30</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Cumbres las brisas III</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>15</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Cumbres de Llano Largo</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Las Brisas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Mangos</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Cumbres Las Brisas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>109</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°49´41.20"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°51´21.49"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>4.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda su desazolve y colocar compuertas al desarenador.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>05/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0113</styleUrl>
+			<Point>
+				<coordinates>-99.85596878072366,16.8281111111111,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00006">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/29.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Cumbres las brisas II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-29</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Cumbres las brisas II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>15</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Cumbres de Llano Largo</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Las Brisas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Mangos</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Cumbres Las Brisas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>110</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°49´41.02"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°51´21.00"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>4.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda su desazolve y colocar compuertas al desarenador.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>05/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle011</styleUrl>
+			<Point>
+				<coordinates>-99.85583333333335,16.82805555555555,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00007">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/28.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Cumbres las brisas I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-28</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Cumbres las brisas I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>15</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Cumbres de Llano Largo</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Las Brisas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Mangos</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Cumbres Las Brisas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>116</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°49´40.96"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°51´17.00"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>4.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>8</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>No se pudo acceder ya que se encontró lleno de maleza y árboles caídos a consecuencia del huracán OTIS.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>05/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01118</styleUrl>
+			<Point>
+				<coordinates>-99.85472222222224,16.82805555555555,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00008">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/20.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>La "Y"</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-20</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>La "Y"</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Garita Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Garita</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Carretera Nacional Acapulco - México</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>La Providencia</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>204</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´42.68"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°51´50.49"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>4.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>19</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Grava</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Presenta erosión en base de la cortina. Se recomienda el desazolve y mantenimiento preventivo.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>30/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0114</styleUrl>
+			<Point>
+				<coordinates>-99.864025,16.87852222222222,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00009">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/16.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Sócrates III</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-18</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Sócrates III</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>6 de Enero Ramal III</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Sócrates</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Marroquin</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>66</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´02.55"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´37.09"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>29/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0110</styleUrl>
+			<Point>
+				<coordinates>-99.87696924754094,16.86737559959394,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00010">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/17.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Sócrates II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-17</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Sócrates II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>6 de Enero Ramal III</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Sócrates</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Marroquin</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>59</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´02.21"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´37.01"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve mecánico, limpieza y deshierbe.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>29/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01120</styleUrl>
+			<Point>
+				<coordinates>-99.87694679394707,16.86728055555554,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00011">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/18.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Sócrates I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-16</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Sócrates I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>6 de Enero Ramal III</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Sócrates</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Marroquin</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>55</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´01.46"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´36.64"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve mecánico, limpieza y deshierbe.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>29/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0115</styleUrl>
+			<Point>
+				<coordinates>-99.87684406107853,16.86707186833719,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00012">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/10.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Camarón III</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Camarón III</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Río Camarón</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Palma Sola - Camarón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Baja California</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Progreso</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>70</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´06.61"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´56.49"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve manual.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>26/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0111</styleUrl>
+			<Point>
+				<coordinates>-99.89902391132586,16.86850208315934,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00013">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/9.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Camarón II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-09</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Camarón II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Río Camarón</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Palma Sola - Camarón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Baja California</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Progreso</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>72</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´08.02"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´56.28"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve manual.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>26/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01113</styleUrl>
+			<Point>
+				<coordinates>-99.89896666666669,16.86889444444445,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00014">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/8.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Camarón I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-08</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Camarón I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Río Camarón</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Palma Sola - Camarón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Palma Sola</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Palma Sola</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>168</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52"44.58´</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´54.85"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>20</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>30</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Grava</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Topografía del lugar</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Colapsado en una sección lado izquierdo aguas abajo. Se recomienda su reconstrucción y desazolve manual.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>26/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01115</styleUrl>
+			<Point>
+				<coordinates>-99.89856893710562,16.87904999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00015">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/27.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Pemex</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-27</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Pemex</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Canal Pemex</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Base Naval</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>U</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Nuevo Centro de Población</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>27</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°50´25.84"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°50´41.54"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>30.1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>11.4</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>30</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda su desazolve.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>04/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01116</styleUrl>
+			<Point>
+				<coordinates>-99.84487165543412,16.84050975053332,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00016">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/25.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Niños Héroes</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-25</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Niños Héroes</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Costa Azul I</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Costa Azul</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Niños Héroes</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Costa Azul</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>58</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´19.55"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°50´42.44"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>40</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>80</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda su limpieza.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>03/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01127</styleUrl>
+			<Point>
+				<coordinates>-99.8451212798245,16.85543055555557,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00017">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/24.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Amates II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-24</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Amates II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Garita Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Garita</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Navegante Juan Pérez y Farallón del O.</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Rodrigo de Triana</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>24</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´46.83"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´12.45"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>14.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>25</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>03/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0116</styleUrl>
+			<Point>
+				<coordinates>-99.87012545868733,16.86300893989667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00018">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/23.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Amates I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Amates I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Garita Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Garita</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Cerrada de los Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Jardín de los Amates</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>28</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´53.45</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´00.43"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>2.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>0</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere limpieza.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>03/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01124</styleUrl>
+			<Point>
+				<coordinates>-99.86678603460778,16.8648472222222,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00019">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/22.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Garita II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-22</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Garita II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Garita Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Garita</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Navegante Juan Perez</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Rodrigo de Triana</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>22</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´46.10"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´12.97"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>20.35</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>30</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.85</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Requiere desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>03/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01129</styleUrl>
+			<Point>
+				<coordinates>-99.87047249984911,16.86261615327638,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00020">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/21.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Garita I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-21</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Garita I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Garita Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Garita</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Navegante Juan Perez</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Rodrigo de Triana</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>23</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´47.40"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´14.18"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>20.35</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>30</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.85</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>0</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>COLAPSADO en 2018, requiere reconstrucción y deshierbe.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>03/02/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01122</styleUrl>
+			<Point>
+				<coordinates>-99.87060641745592,16.86316666666666,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00021">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/19.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Telmex</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-19</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Telmex</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>6 de Enero Ramal III</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Cuahutemoc y Calle Maracas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Marroquin</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>57</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´54.60"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°52´45.34"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>5.9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>El taponamiento del cauce frente al desarenador en colindancia con la Av. Cuauhtémoc y el azolve del desarenador al 100%. Se recomienda el desazolve del cauce y del desarenador.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>29/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0112</styleUrl>
+			<Point>
+				<coordinates>-99.87926018284107,16.86516616155105,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00022">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/15.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Gachupín</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-15</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Gachupín</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Insurgentes Ramal II</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Adolfo Ruiz Cortinez y (ECA)</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Ampliación Col. Barranca de la Laja</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>162</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´30.26"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´02.24"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>15.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>4</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcilla</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Topografía del lugar</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Dos árboles caídos sobre el desarenador y el azolve al 100%. Se recomienda la tala de los árboles y el retiro de los troncos, el desazolve del desarenador.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>27/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01128</styleUrl>
+			<Point>
+				<coordinates>-99.88395558385136,16.87507186050411,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00023">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/14.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Insurgentes IV</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Insurgentes IV</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Insurgentes Enfermería</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Mortero - Bajada de las Anclas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Las Anclas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>24</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´02.13"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´02.09"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>4</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>27/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0118</styleUrl>
+			<Point>
+				<coordinates>-99.88391462535027,16.86725833333332,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00024">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/13.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Insurgentes III</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-13</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Insurgentes III</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Insurgentes Enfermería</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Mortero - Bajada de las Anclas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Las Anclas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>25</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´02.70"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´02.49"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.65</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>27/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01114</styleUrl>
+			<Point>
+				<coordinates>-99.88402628947107,16.86741621161661,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00025">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/6.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Av. México y Calle 12</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-06</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Av. México y Calle 12</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>6</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Ramal Alta Cuauhtémoc</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Aguas Blancas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. México y Callejón Boca Negra</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Col. Cuahutemoc</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>45</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´57.63"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°54´56.42"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>26</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>7.6</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>40</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Una hoya de drenaje azolvada dentro del cauce atrás del desarenador. Se recomienda el desazolve de la hoya y desarenador.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>22/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0119</styleUrl>
+			<Point>
+				<coordinates>-99.91567222222221,16.86600833333332,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00026">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/12.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Insurgentes II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-12</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Insurgentes II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Insurgentes Enfermería</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Solidaridad</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Hornos Insurgentes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>39</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´03.49"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´02.76"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>4</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>27/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01110</styleUrl>
+			<Point>
+				<coordinates>-99.88409974791676,16.86763536818871,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00027">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/7.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Calle 12</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-07</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Calle 12</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>6</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Ramal Alta Cuauhtémoc</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Aguas Blancas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Calle 12</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Col. Cuahutemoc</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>25</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°51´53.99"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°54´57.46"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>25.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>5.7</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>50</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>22/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01117</styleUrl>
+			<Point>
+				<coordinates>-99.91596116184496,16.8649979094027,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00028">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/11.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Insurgentes I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-11</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Insurgentes I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Insurgentes Enfermería</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Magallanes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Solidaridad</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Fracc. Hornos Insurgentes</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>40</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°52´05.73"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°53´09.24"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>0.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arena</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>Si</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td></td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve mecánico.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>27/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01121</styleUrl>
+			<Point>
+				<coordinates>-99.8858999129541,16.86825833333333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00029">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/5.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Azucenas III</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-05</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Azucenas III</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Alacrán</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Jardín</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Bambues y andador azucenas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Jardín Mangos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>95</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°53´28.80"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°57´16.65"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcila</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve manual.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>20/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01123</styleUrl>
+			<Point>
+				<coordinates>-99.95462435344727,16.89133010765597,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00030">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/4.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Azucenas II</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-04</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Azucenas II</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Alacrán</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Jardín</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Bambues y andador azucenas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Jardín Mangos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>98</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°53´28.65"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°57´15.86"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcila</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda desazolve manual.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>20/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle01119</styleUrl>
+			<Point>
+				<coordinates>-99.95440059146364,16.89128929987811,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00031">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<center><img src="https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/desarenadores/3.gif"></center>
+<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Azucenas I</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>ID</td>
+
+<td>D-03</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>Azucenas I</td>
+
+</tr>
+
+<tr>
+
+<td>Zona</td>
+
+<td>3</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Cauce</td>
+
+<td>Alacrán</td>
+
+</tr>
+
+<tr>
+
+<td>Cuenca</td>
+
+<td>Jardín</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Bambues y andador azucenas</td>
+
+</tr>
+
+<tr>
+
+<td>Colonia</td>
+
+<td>Jardín Mangos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Elevación</td>
+
+<td>101</td>
+
+</tr>
+
+<tr>
+
+<td>Coordenadas N</td>
+
+<td>16°53´28.31"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Coordenadas O</td>
+
+<td>99°57´13.19"</td>
+
+</tr>
+
+<tr>
+
+<td>Longitud (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Ancho (mts)</td>
+
+<td>13</td>
+
+</tr>
+
+<tr>
+
+<td>Altura (mts)</td>
+
+<td>1.8</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nivel de azolve (%)</td>
+
+<td>100</td>
+
+</tr>
+
+<tr>
+
+<td>Material de azolve</td>
+
+<td>Arcila</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Maquinaria pesada</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>¿Qué lo impide?</td>
+
+<td>Construcción de viviendas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>¿Daños visibles?</td>
+
+<td>No</td>
+
+</tr>
+
+<tr>
+
+<td>Observaciones</td>
+
+<td>Se recomienda el desazolve manual.</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha</td>
+
+<td>20/01/2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0117</styleUrl>
+			<Point>
+				<coordinates>-99.95366328550035,16.89120051918163,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

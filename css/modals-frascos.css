@@ -1,0 +1,85 @@
+/* ==========================================================
+                Estilos originales de frascos
+   ========================================================== */
+.encabezado {
+    text-align: center !important; 
+    margin-left: 0px !important; 
+    color: #FFF !important; 
+    font-size: 11px !important; 
+    display: block;
+    text-decoration: none !important;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
+.encabezado:hover { 
+    color: #FED500 !important; 
+    text-shadow: 0px 0px 10px #000 !important; 
+}
+
+.super-link { 
+    text-decoration: none !important; 
+    font-weight: bold; 
+    font-size: 11px; 
+    display: block; 
+    text-align: left; 
+    margin-left: 65px; 
+}
+
+.super-link:hover { 
+    color: #9C020E; 
+    text-shadow: 0px 0px 5px #FED500;
+}
+
+.cat1 { color: #022D57; }
+.cat2 { color: #9C020E; }
+.cat3 { color: #EF9A49; }
+.cat4 { color: #4C483F; }
+.cat5 { color: #006D2C; }
+
+/* ===================================================
+        INICIALIZACIÓN Y CORRECCIÓN DE FANCYBOX V5
+   ===================================================*/
+.fancybox__backdrop {
+    background: rgba(0, 0, 0, 0.6) !important;
+    backdrop-filter: none !important;
+}
+
+.fancybox__content {
+    background: #ffffff !important;
+    border-radius: 6px !important;
+    padding: 30px !important;
+    max-width: 650px !important;
+    width: 90% !important;
+    max-height: 80vh !important;
+    overflow-y: auto !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2) !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+}
+
+.fancybox__content * {
+    white-space: normal !important;
+    text-overflow: clip !important;
+    overflow: visible !important;
+}
+
+.f-text-content, div[id^="texto"] {
+    display: none;
+}
+
+.fancybox__content h1 {
+    font-size: 16px !important;
+    padding-bottom: 8px !important;
+    margin-top: 0 !important;
+    margin-bottom: 15px !important;
+}
+
+.fancybox__content p, 
+.fancybox__content li {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 13px !important;
+    color: #292828 !important;
+    line-height: 1.6 !important;
+    word-break: break-word !important;
+}

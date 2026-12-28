@@ -1,0 +1,325 @@
+/* Ocultar elementos inferiores estrictamente en pantalla completa */
+.modo-fullscreen table[width="100%"]:has(.encabezado),
+.modo-fullscreen .frascos-container,
+.modo-fullscreen .banner-slider-container,
+.modo-fullscreen .app-footer {
+    display: none !important;
+}
+
+/* ==========================================================
+                ESTILOS PANTALLA COMPLETA
+   ========================================================== */
+#div_max_mapa {
+    width: 100%;
+    padding-right: 15px;
+    box-sizing: border-box;
+    text-align: right;
+    margin-top: 5px;
+}
+
+#max_mapa {
+    text-decoration: none;
+    font-weight: bold;
+    color: #036;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+#max_mapa:hover {
+    background-color: rgba(0, 51, 102, 0.08);
+}
+
+.modo-fullscreen {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: hidden !important;
+}
+
+.modo-fullscreen #map {
+    flex: 1 1 auto !important;
+    height: 100% !important;
+}
+
+.modo-fullscreen #formulario {
+    flex: 0 0 280px !important;
+    width: 280px !important;
+    height: 100% !important;
+}
+
+/* ==========================================================
+            ESTILOS BOTONES MAPA Y SATÉLITE DE MAPS
+   ========================================================== */
+.gm-style .gm-style-mtc button {
+    background: #ececec !important;
+    color: #003b78 !important;
+    border: 1px solid #b5b5b5 !important;
+    border-radius: 6px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .12);
+    font-weight: 500 !important;
+    transition: .2s ease;
+}
+
+.gm-style .gm-style-mtc button:hover {
+    background: #f4f4f4 !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .18);
+}
+
+.gm-style .gm-style-mtc button[aria-pressed="true"] {
+    background: #003b78 !important;
+    color: #fff !important;
+    border-color: #003b78 !important;
+}
+
+/* ==========================================================
+                        ESTILOS LEYENDA
+   ========================================================== */
+.atlas-legend {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #b5b5b5;
+    border-radius: 6px;
+    padding: 10px 14px;
+    max-width: 280px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 1000;
+}
+
+.legend-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #036;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+}
+
+.legend-close {
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #666;
+    cursor: pointer;
+}
+
+/* ==========================================================
+                    ESTILOS BOTÓN IMPRIMIR
+   ========================================================== */
+#btnImprimirFlotante {
+    position: absolute;
+    top: 14px;
+    right: 15px;
+    background: linear-gradient(to bottom, #f9f9f9 0%, #e4e4e4 100%);
+    border: 1px solid rgba(0, 0, 0, .18);
+    border-bottom: 1px solid #003366;
+    color: #003366;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 999;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#btnImprimirFlotante:hover {
+    background: #45556d;
+    color: white;
+}
+
+.map-section-wrapper {
+    width: 100%;
+    height: 520px;
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    padding: 0 10px 10px 10px;
+    gap: 10px;
+}
+
+/* ==========================================================
+   BOTÓN COMPACTO + PANEL DESPLEGABLE DE MAPA BASE
+   (sustituye al mapTypeControl de Google Maps)
+   ========================================================== */
+
+/* Botón compacto visible */
+.mapa-base-toggle {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 11;
+    background: rgba(255, 255, 255, .95);
+    border: 1px solid #b5b5b5;
+    border-bottom: 2px solid #003366;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #003366;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .18);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    transition: background .2s ease, color .2s ease, box-shadow .2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    user-select: none;
+}
+
+.mapa-base-toggle:hover {
+    background: #45556d;
+    color: #ffffff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .25);
+}
+
+/* Panel desplegable */
+.mapa-base-selector {
+    position: absolute;
+    top: 46px;
+    /* justo debajo del botón */
+    left: 10px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: rgba(255, 255, 255, .95);
+    border: 1px solid #b5b5b5;
+    border-radius: 6px;
+    padding: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .22);
+    font-family: Arial, Helvetica, sans-serif;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    transition: opacity .18s ease, transform .18s ease;
+    opacity: 1;
+    transform: translateY(0);
+    transform-origin: top left;
+}
+
+/* Estado oculto (arranque y al contraer) */
+.mapa-base-selector.oculto {
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+}
+
+.mapa-base-btn {
+    background: linear-gradient(to bottom, #f9f9f9 0%, #e4e4e4 100%);
+    border: 1px solid rgba(0, 0, 0, .18);
+    border-bottom: 2px solid #003366;
+    color: #003366;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease;
+    min-width: 72px;
+    text-align: center;
+}
+
+.mapa-base-btn:hover {
+    background: #45556d;
+    color: #ffffff;
+}
+
+.mapa-base-btn.activa {
+    background: #003366;
+    color: #ffffff;
+    border-color: #003366;
+}
+
+.mapa-base-etiquetas {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #24354D;
+    padding: 2px 4px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.mapa-base-etiquetas input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.mapa-base-etiquetas input[type="checkbox"]:disabled {
+    cursor: not-allowed;
+    opacity: .55;
+}
+
+.mapa-base-etiquetas input[type="checkbox"]:disabled+* {
+    cursor: not-allowed;
+    opacity: .55;
+}
+
+/* ==========================================================
+   OCULTAR CONTROLES NATIVOS DE OPENLAYERS QUE ESTORBAN
+   El selector de mapa base propio ya ocupa la esquina superior izquierda.
+   ========================================================== */
+.ol-zoom,
+.ol-rotate,
+.ol-geolocation {
+    display: none !important;
+}
+
+/* ==========================================================
+   POPUP GLOBO (estilo Google Earth / Google Maps)
+   ========================================================== */
+#ol-popup {
+    box-sizing: border-box;
+    max-width: min(440px, 92vw);
+    overflow: visible;
+    /* la flecha sobresale */
+}
+
+#ol-popup-contenido {
+    box-sizing: border-box;
+    max-height: 65vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#ol-popup-contenido table {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box;
+}
+
+#ol-popup-contenido img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+}
+
+/* Flecha inferior del globo (refuerzo con clase, por si se reutiliza) */
+.ol-popup-flecha {
+    filter: drop-shadow(0 2px 1px rgba(0, 0, 0, .15));
+}
+
+ /* Botón de exportar oculto en modo normal; visible solo en pantalla completa */
+    #btnImprimirFlotante.oculto-normal {
+        display: none;
+    }

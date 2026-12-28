@@ -1,0 +1,84 @@
+@media print {
+    @page {
+        size: landscape;
+        margin: 8mm;
+    }
+
+    html,
+    body {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    body::before {
+        content: "Visor Cartográfico Interactivo - Vista de Mapa";
+        display: block !important;
+        text-align: center !important;
+        font-size: 13px !important;
+        font-weight: bold !important;
+        color: #036 !important;
+        font-family: Arial, sans-serif !important;
+        margin-bottom: 6px !important;
+    }
+
+    #formulario,
+    #toggle_box,
+    #div_max_mapa,
+    h2,
+    .titulo-atlas,
+    #max_mapa,
+    .banner-slider-container,
+    .app-footer,
+    table[width="100%"]:has(.encabezado),
+    #btnImprimirFlotante,
+    #header-atlas,
+    #mapaBaseSelector,
+    #btnMapaBaseToggle,
+    #chkEtiquetas,
+    .mapa-base-selector,
+    .mapa-base-toggle,
+    #map-legend,
+    .atlas-legend,
+    .ol-attribution,
+    .ol-zoom,
+    .ol-rotate {
+        display: none !important;
+    }
+
+    #contenedor {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+    }
+
+    .map-section-wrapper {
+        width: 100% !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: block !important;
+    }
+
+    .map-section-wrapper>div {
+        width: 100% !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        position: static !important;
+    }
+
+    #map {
+        position: relative !important;
+        width: 100% !important;
+        height: 520px !important;
+        border: 1px solid #b5b5b5 !important;
+        z-index: 1 !important;
+    }
+}

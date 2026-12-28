@@ -1,0 +1,184 @@
+/* ==========================================================
+                        ESTILOS GENERALES
+   ========================================================== */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #e1e9f8, #e4e5e6) fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #292828;
+}
+
+#contenedor {
+    width: 1040px !important;
+    margin: 25px auto !important;
+    background-color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(10, 10, 10, 0.08);
+    border: 1px solid #f1f2f5;
+    box-sizing: border-box;
+    position: relative;
+    overflow: visible !important;
+}
+
+#toggle_box {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #eaeaf7, #fcfafa) fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #272626;
+}
+
+/* ==========================================================
+                    ESTILOS ENCABEZADO
+   ========================================================== */
+#header-atlas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    box-sizing: border-box;
+    width: 100%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.header-logo-left {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.header-logo-left img {
+    max-height: 55px;
+    width: auto;
+    display: block;
+}
+
+.titulo-atlas {
+    font-size: 22px;
+    font-weight: bold;
+    color: #036;
+    text-align: center;
+    margin: 0;
+    flex: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+    padding: 0 15px;
+}
+
+.header-logo-right {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-logo-right img {
+    max-height: 50px;
+    width: auto;
+    display: block;
+}
+
+/* ==========================================================
+                ESTILOS PARA EL SLIDER / CARRUSEL
+   ========================================================== */
+.banner-slider-container {
+    width: 1040px !important;
+    max-width: 100% !important;
+    margin: 20px auto 0 auto !important;
+    background: #f8f9fa;
+    padding: 15px 0;
+    overflow: hidden !important;
+    border-radius: 6px;
+    box-sizing: border-box !important;
+    box-shadow: 0 4px 12px rgba(10, 10, 10, 0.05);
+}
+
+.banner-slider-track {
+    display: flex !important;
+    width: max-content !important;
+    align-items: center;
+    animation: scrollBannerItems 35s linear infinite;
+}
+
+.banner-slider-track:hover {
+    animation-play-state: paused;
+}
+
+.banner-slider-item {
+    flex: 0 0 auto;
+    margin-right: 35px;
+}
+
+.banner-slider-item img {
+    height: 95px;
+    width: auto;
+    display: block;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+    transition: transform 0.2s ease;
+}
+
+.banner-slider-item img:hover {
+    transform: scale(1.05);
+}
+
+@keyframes scrollBannerItems {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ==========================================================
+                    ESTILOS PARA EL FOOTER
+   ========================================================== */
+.app-footer {
+    width: 1040px !important;
+    max-width: 100% !important;
+    margin: 20px auto 30px auto !important;
+    background: #ffffff;
+    border: 1px solid #b5b5b5;
+    border-radius: 6px;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0 4px 12px rgba(10, 10, 10, 0.05);
+}
+
+.footer-logo-container {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.footer-logo-container img {
+    max-height: 120px;
+    width: auto;
+    display: block;
+}
+
+.footer-text-content {
+    flex: 1;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.app-footer h3 {
+    font-size: 13px;
+    font-weight: bold;
+    color: #036;
+    margin: 0 0 4px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.app-footer p {
+    font-size: 12px;
+    color: #555555;
+    margin: 0;
+    line-height: 1.4;
+}

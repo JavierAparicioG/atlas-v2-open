@@ -1,0 +1,4003 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Document id="refugios2025" xsi:schemaLocation="http://www.opengis.net/kml/2.2 http://schemas.opengis.net/kml/2.2.0/ogckml22.xsd http://www.google.com/kml/ext/2.2 http://code.google.com/apis/kml/schema/kml22gx.xsd">
+	<name>refugiosWeb2026</name>
+	<Snippet maxLines="0"></Snippet>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1327"></atom:link>
+	<Style id="IconStyle010">
+		<IconStyle>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/refugio.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<ListStyle>
+		</ListStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="IconStyle0100">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#IconStyle010</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#IconStyle0101</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="IconStyle0101">
+		<IconStyle>
+			<Icon>
+				<href>https://acapulco.gob.mx/proteccioncivil/wp-content/atlasdigital/imagenes/iconos/refugio.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>ff000000</color>
+			<scale>0.666667</scale>
+		</LabelStyle>
+		<ListStyle>
+		</ListStyle>
+		<PolyStyle>
+			<color>ff000000</color>
+			<outline>0</outline>
+		</PolyStyle>
+	</Style>
+	<Folder id="FeatureLayer0">
+		<name>refugiosWeb2026</name>
+		<open>1</open>
+		<Snippet maxLines="0"></Snippet>
+		<Placemark id="ID_00001">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Guadalupe Victoria</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 1 "Puesta del sol"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>1</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Guadalupe Victoria</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Guadalupe Victoria</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>6</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>El Pedregoso</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Jorge Luis Linares Valderrama</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Efrén Simón Díaz</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.96097940751967,16.92059823011287,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00002">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Cetis No. 41</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 4 "Nueva Era"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>5</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Cetis No. 41</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Carretera Pie de la Cuesta</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>Km 6.5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Modulo Vicente Guerrero</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Marisol García Benítez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Arq. Jonathan Salas Salas responsable de PC</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.93763611111098,16.87751111111713,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00003">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Tecnica 152</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 20-A "Puerto Marquez"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>31</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Tecnica 152</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Miramar</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Fracc. Miramar</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Gerardo Navarrete Bataz</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sub-Dir T.V. Omar Ríos Miranda</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.8189387730577,16.81159976672169,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00004">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Felicitas V. Jimenez</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 20-C "Barra vieja"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>34</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Felicitas V. Jimenez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Lerdo de Tejada</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Plan de los Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Profr. Nabor Flores Roque</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>(asistente de servicios) Lorenzo Morales Barrera</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.74097509225702,16.74932484581358,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00005">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Juan N. Alvarez</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 20-C "Barra  vieja"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>33</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Juan N. Alvarez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Lerdo de Tejada</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Plan de los Amates</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Germán Bulmaro Morales Baños</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Profra. Natividad Campos Rodríguez</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.74157777777776,16.74947500000572,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00006">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Fed. Acapulco No. 4</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 6 "Juan Álvarez"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>6</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Fed. Acapulco No. 4</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>5 Esq. Emiliano Zapata</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Bella Vista</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Armando Tlacaelel Alcaraz Núñez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Ismael Basilio</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.90795833333324,16.86320833333933,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00007">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. No. 2 Jesus Mastache Roman</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 6 "Juan Álvarez"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>7</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. No. 2 Jesus Mastache Roman</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Francisco I. Madero Esq. Reforma</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Morelos</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Ramón Arturo Ávila Sánchez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sub-Dir. Leonila Barrera Vázquez</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.90590277777767,16.87551388889489,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00008">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Jardin de Niños Educadora Guerrerense</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 7 "Camarón"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>8</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Jardin de Niños Educadora Guerrerense</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Del Maestro</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Palma Sola</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Rosa Isela Robles Mendoza</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td></td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.8967199483709,16.87936169895747,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00009">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Plan de Ayutla</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 2 "San isidro"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>2</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Plan de Ayutla</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>San Isidro y Av. San Isidro</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>San Isidro</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Faustino Zuñiga Zuñiga</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Francisco Sotelo Olea (intendente)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.95714846308698,16.91403142532366,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00010">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Tec. 1 Juan de Dios Batiz</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 7 "Camarón"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>9</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Tec. 1 Juan de Dios Batiz</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Ruiz Cortinez</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Alta Progreso</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Ana Lilia Orozco Rezendiz</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sub-Dir Profra. Martha Ramírez Gatica</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.89154685997767,16.87424177692524,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00011">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Fed. Amado Nervo</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 8 "Magallanes"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>10</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Fed. Amado Nervo</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Solidaridad</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Fracc. Hornos Insurgentes</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Ofelia Rivero San Martín</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sub-Dir - Moises Ortiz Vazquez</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.88616924791951,16.86945385816009,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00012">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Gral. Ignacio Chavez</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 8 "Magallanes"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>11</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Gral. Ignacio Chavez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Ruiz Cortinez</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Alta Mira</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Norma Cecilia Mujica Castillo</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sub-Dir Miguel Salome Valdovinos</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.8805965180303,16.87567435219594,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00013">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>CDC Margarita Maza de Juarez</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 9 "Garita"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>12</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>CDC Margarita Maza de Juarez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Victoria</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>La Laja</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>C.P. Karina Delgado Balanzar</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Vigilancia 24 Hrs.</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.87570833333325,16.87668611111714,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00014">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Colegio de Bachilleres 2</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 9 "Garita"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>13</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Colegio de Bachilleres 2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Del Mar, Cañada de los amates</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Jardin de los amates</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Lic. Iván Ocampo Gaitán</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Cutberto Serna Camacho, José Luis Apreza, Sub-Admin José de Jesús Alguines Dorantes</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.86194821986078,16.86599595793235,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00015">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Maria Orozco de Marrón</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 14 "Costa Azul"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>22</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Maria Orozco de Marrón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Hilario Malpica</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Costa Azul</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Profr. Atanacio Carbajal Domínguez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>María de Jesús Hernández Marcelo</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.84624993517312,16.85493001012259,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00016">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Nezahualcoyolt</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 14 "Costa Azul"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>23</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Nezahualcoyolt</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>8, esq. Calle Zapata</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Extencion icacos</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Profr. Elías Duarte Mojica</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Eduardo Chavez Pastrana</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.84119999999994,16.84172222222816,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00017">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. José Guadalupe Zuno Hernandez</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 15 "Las Brisas"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>24</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. José Guadalupe Zuno Hernandez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Principal</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Cumbres de Llano Largo</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Vicente Campos Tamarid</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sra. Marlen Contreras Vazquez</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.84161111111104,16.82730277778368,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00018">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Lázaro Cárdenas del Río Vesp. Juan Escutia (Mat.)</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 10 "20 de Noviembre"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>14</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Lázaro Cárdenas del Río Vesp. Juan Escutia (Mat.)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Granjas</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Col. Huertas de Sta. Elena</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Cesar Octavio Morales Nava</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Comité de padres de familia Aurora Burgos Delgado</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.84227777777771,16.89338611111717,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00019">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Plan de Ayala (M) y Tierra y Libertad (v)</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 10 "20 de Noviembre"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>15</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Plan de Ayala (M) y Tierra y Libertad (v)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Entre calle 10 y 2</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Emiliano Zapata</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Profr. Angel Gonzalez Castrejón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Profr. Bernardo Barreto García</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.83693882660745,16.90117932896327,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00020">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. Fed. No. 3 Aztecalli</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 3 "Jardín"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. Fed. No. 3 Aztecalli</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Ahuehuetes</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Jardin Azteca</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Filiberto Caleb Diaz Martinez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Israel (vigilante)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.95089999999986,16.89281666667273,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00021">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Templo El Buen Pastor</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 11 "Simón Bolívar"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>19</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Templo El Buen Pastor</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Vicente Guerrero esq. Calle 9</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Postal</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Guadalupe González Hernández</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Abner Blanco González</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.82853611111106,16.90322500000609,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00022">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Colegio de Bachilleres No. 16</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 11 "Simón Bolívar"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>18</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Colegio de Bachilleres No. 16</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>14 Esq. Calle 30</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Postal</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Raúl Pacheco Salinas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Irene Guadalupe castro Maya</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.83277499999996,16.90723055556164,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00023">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Sec. David Alfaro Siqueiros</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 12 "Zapata"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>21</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Sec. David Alfaro Siqueiros</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Juan R. Escudero</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Ampliación La Venta</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Roberto Carlos Rios Mateo</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>(Intendente) Adonai Cortez Tizapa, Martin Bailon Olea (contralor), Prof. Iván Rafael Morales Castellano</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.81512954685675,16.91010568589367,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00024">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Templo Rosa de Sarón</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 12 "Zapata"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>20</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Templo Rosa de Sarón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Principal de la mica</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>La Mica</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Pastor Oscar Hernández Domínguez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Beatriz Castillo Morgan (secretaria de la iglesia)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.81773544530313,16.91644098581192,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00025">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Unidad Deportiva Jorge Campos</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 10-A "Las Cruces"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>17</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Unidad Deportiva Jorge Campos</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Eje Central y Vicente Guerrero</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Renacimiento</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Lic. Adolfo Vargas Hernández</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Maru Eugenia delegada Municipal</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.82395833333328,16.89090277778383,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00026">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Cetis No. 90</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 10-A "Las Cruces"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>16</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Cetis No. 90</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Retorno Educacion Esq. Alta Quebradora</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Renacimiento</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Directora Arminda Delegado Trujillo</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Edgar de la Cruz jefe de servicios administrativos</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.83524563183747,16.88944758171857,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00027">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Centro de Estudios Tec. Del Mar</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 3 "Jardín"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>4</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Centro de Estudios Tec. Del Mar</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Carr Aca-Pie de la cuesta Km 8</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>18</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Jardin Palmas</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Jaime Castellanos Mayo</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>(Sub Dir Admin) Fidel Ruiz Gorgua</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.94843153079816,16.88235689348177,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00028">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Jardin de Niños Vasco de Quiroga</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 17 "La Sabana"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>25</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Jardin de Niños Vasco de Quiroga</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Allende esq. cerrada de Allende</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Martires de Cuilapa</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Profra. Magali Laurel Vargas</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Ernesto Baranda Zepina (asistente de servicio)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.82282777777775,16.87953333333937,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00029">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Juan Alvarez</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 17 "La Sabana"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>26</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Juan Alvarez</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>8 de Septiembre y 9 de Agosto</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Col. Martires de Cuilapa</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Profr. Andrés Terrazas Hernández (T.M.)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Profr. Octavio Pelaez Reyes (T.V.)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.82140371886001,16.87894322388283,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00030">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Urbana Articulo 123</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 18 "Coloso"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>27</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Urbana Articulo 123</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Prolongacion Av. Las Torres</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>El Coloso</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Martín Jhanel Analla de la O</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Felipe de Jesús Trujillo Hernández</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.81253330924845,16.85370000000596,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00031">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Fed. Francisco Figueroa Mata</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 18 "Coloso"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>28</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Fed. Francisco Figueroa Mata</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Las Torres Circuito Nororiente</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>30</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>El Coloso</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Jonathan Bautista López</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Administrativo Argenis Bailon Mayo</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.81632063826156,16.84848656727778,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00032">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Luis Donaldo Colosio</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 20-B "Colosio"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>32</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Luis Donaldo Colosio</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Circuito Francisco Ruiz Massieu</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Luis Donaldo Colosio</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>T.M. Prof. Ildefonso Reyes Taboada</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Sra. Reina Méndez Velázquez</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.80103419029477,16.79888818032395,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00033">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Unidad Academica Regional Superior Campus Llano Largo</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 19 "Llano Largo"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>30</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Unidad Academica Regional Superior Campus Llano Largo</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Carretera Cayaco Puerto Marquez</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>Parcela 56, 57 y 58</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Llano Largo</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Dr. Leonardo Jesús Saldaña Pineda</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Dr. Justiniano González González</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.7953404806432,16.8300622597207,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="ID_00034">
+			<Snippet maxLines="0"></Snippet>
+			<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>Esc. Prim. Mat. Emiliano Zapata</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Localización</td>
+
+<td>Zona 19 "Llano Largo"</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>No. refugio</td>
+
+<td>29</td>
+
+</tr>
+
+<tr>
+
+<td>Refugio</td>
+
+<td>Esc. Prim. Mat. Emiliano Zapata</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Calle</td>
+
+<td>Av. Cervantes Delgado</td>
+
+</tr>
+
+<tr>
+
+<td>Número</td>
+
+<td>s/n</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Colonia</td>
+
+<td>Navidad</td>
+
+</tr>
+
+<tr>
+
+<td>Director</td>
+
+<td>Jose Luis Lanche Eulogio</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Responsable</td>
+
+<td>Raquel Gónzalez Pérez</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de inspección</td>
+
+<td>Enero 2026</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>]]></description>
+			<styleUrl>#IconStyle0100</styleUrl>
+			<Point>
+				<coordinates>-99.8164792097037,16.82859382741647,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

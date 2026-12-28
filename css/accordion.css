@@ -1,0 +1,176 @@
+/* ==========================================================
+                    ESTILOS PARA ACORDEONES
+   ========================================================== */
+.accordion-group.is-open > .accordion-header::before,
+.sub-accordion-group.is-open > .sub-accordion-header::before {
+    transform: rotate(90deg);
+}
+
+.modern-accordion {
+    width: 100%;
+    min-width: 230px;
+    padding: 5px;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.accordion-group {
+    background: #e6e6e6;
+    border: 1px solid #b5b5b5;
+    border-radius: 3px;
+    margin-bottom: 4px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #036;
+    background: linear-gradient(to bottom, #f9f9f9 0%, #e4e4e4 100%);
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.accordion-header::before {
+    content: "▸";
+    font-size: 11px;
+    color: #333;
+    transition: transform 0.2s ease;
+}
+
+.accordion-body {
+    background: #ffffff;
+    padding: 8px 10px;
+    border-top: 1px solid #b5b5b5;
+}
+
+.sub-accordion-group {
+    background: #eaeaea;
+    border: 1px solid #c0c0c0;
+    border-radius: 3px;
+    margin: 6px 0;
+    overflow: hidden;
+}
+
+.sub-accordion-header {
+    padding: 8px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #036;
+    background: linear-gradient(to bottom, #fbfbfb 0%, #eaeaea 100%);
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.sub-accordion-header::before {
+    content: "▸";
+    font-size: 10px;
+    color: #444;
+    transition: transform 0.2s ease;
+}
+
+.sub-accordion-body {
+    background: #ffffff;
+    padding: 6px 8px;
+    border-top: 1px solid #c0c0c0;
+}
+
+.accordion-body label,
+.accordion-body span,
+.accordion-body li,
+.sub-accordion-body label,
+.sub-accordion-body span,
+.sub-accordion-body li,
+.menu-list li {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    color: #222222 !important;
+}
+
+.menu-list {
+    list-style: none;
+    padding-left: 15px;
+    margin: 5px 0;
+}
+
+.menu-list li,
+.accordion-body li,
+.sub-accordion-body li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+/* ==========================================================
+                    SUB ACORDEON NIVEL 3
+   ========================================================== */
+.sub-sub-accordion-group { 
+    background: #f2f2f2;
+    border: 1px solid #d0d0d0;
+    border-radius: 3px;
+    margin: 4px 0;
+    overflow: hidden;
+}
+
+.sub-sub-accordion-header {
+    padding: 6px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #036;
+    background: linear-gradient(to bottom, #ffffff 0%, #ededed 100%);
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.sub-sub-accordion-header::before {
+    content: "▸";
+    font-size: 9px;
+    color: #555;
+    transition: transform 0.2s ease;
+}
+
+.sub-sub-accordion-body {
+    background: #ffffff;
+    padding: 5px 6px;
+    border-top: 1px solid #d0d0d0;
+}
+
+.sub-sub-accordion-group.is-open > .sub-sub-accordion-header::before {
+    transform: rotate(90deg);
+}
+
+/* ==========================================================
+                    ESTILOS BOTÓN LIMPIAR
+   ========================================================== */
+.btn-limpiar, .btn-imprimir {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #036;
+    background: linear-gradient(to bottom, #f9f9f9 0%, #e4e4e4 100%);
+    border: 1px solid #b5b5b5;
+    border-radius: 3px;
+    cursor: pointer;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.btn-limpiar:hover, .btn-imprimir:hover {
+    background: linear-gradient(to bottom, #ffffff 0%, #dcdcdc 100%);
+    border-color: #999999;
+}

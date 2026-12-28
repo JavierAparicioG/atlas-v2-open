@@ -1,0 +1,58 @@
+
+# Documentación técnica | Atlas Cartográfico Web V2 Open (OpenLayers)
+
+**Autor:** Javier Aparicio García  
+**Alcance:** funcionamiento de V2 Open, basada en OpenLayers 10 y mapas base gratuitos de Esri. No describe la V2 Google ni la futura V4.
+
+## 1. Propósito y límites
+
+Visor web de consulta de capas KML con:
+- Acordeones de hasta tres niveles.
+- Representación de puntos, líneas y polígonos.
+- Simbología KML y procesamiento de iconos en Canvas.
+- Popup globo con botón de cierre y anclaje a la geometría.
+- Pantalla completa con reorganización de interfaz.
+- Limpieza del visor.
+- Mapas base gratuitos (Topo y Satélite) y etiquetas condicionales.
+- Exportación a PDF con jsPDF (solo en pantalla completa).
+
+**No dispone de backend ni panel administrativo.** Las capas se registran editando `js/config/kml-layers.js` y el HTML.
+
+## 2. Arquitectura y ejecución
+
+- **HTML:** estructura DOM de acordeones, leyenda (contenedor), impresión/exportación y controles.
+- **CSS:** separado por responsabilidad (`main.css`, `accordion.css`, `map-ui.css`, `modals-frascos.css`, `print.css`).
+- **JavaScript clásico:** funciones globales compartidas; sin módulos ES.
+- **OpenLayers 10 (UMD):** motor cartográfico (`ol.Map`, `ol.View`, `ol.layer.Tile`, `ol.source.XYZ`, `ol.layer.Vector`, `ol.source.Vector`, `ol.Overlay`).
+- **Esri ArcGIS Server (servicios públicos):** `World_Topo_Map`, `World_Imagery`, `World_Boundaries_and_Places`, `World_Transportation`.
+- **toGeoJSON:** conversión de KML a GeoJSON en el navegador.
+- **Fancybox:** ventanas modales informativas de las tarjetas temáticas.
+- **jsPDF:** generación del PDF a partir del canvas real de OpenLayers.
+
+### Estructura de referencia
+
+```text
+index.html
+assets/
+css/
+  main.css
+  accordion.css
+  map-ui.css
+  modals-frascos.css
+  print.css
+js/
+  config/
+    map-config.js
+    kml-layers.js
+  map/
+    kml-styles.js
+    kml-loader.js
+    map-init.js
+  ui/
+    accordion.js
+    fullscreen.js
+    reset-map.js
+    print-map.js
+    modals.js
+  app.js
+data/
